@@ -146,3 +146,41 @@ Only your readable unseen messages/alerts count, independently of the selected
 calendar employee or device delivery cursor. Mark as seen or remove using the
 existing actions. Count refreshes on opening, roughly each visible minute, and
 when returning to the app/tab. At zero it is hidden; outages do not block Calendar.
+
+
+## Utvidet stempling / Extended time clock
+
+Leder med tilgang til arbeidsplan kan aktivere **Utvidet stempling** under
+**Innstillinger → Stemplingssystem**. Stempling må være aktivert først.
+Deaktivering av stempling slår også av utvidet stempling. Funksjonen er av
+som standard. Oppsettet gjelder den valgte bedriften/avdelingen, som de øvrige
+stempelinnstillingene.
+
+Den ansatte velger **Stemple inn** og skanner plasseringens QR-kode eller NFC
+ved arbeidsdagens start. Ved flytting til et annet arbeidssted velges
+**Stemple inn** igjen. Det kan også stemples inn ved retur til en tidligere
+plassering. Mellomregistreringene vises som **Plasseringsstempling** i
+stemplingsloggen, med tidspunkt, sted og eventuell avdeling. Ingen utstempling
+kreves mellom stedene. Ved arbeidsdagens slutt velges **Stemple ut** én gang,
+fra en hvilken som helst gyldig stempelplassering.
+
+Kalender, vaktbok og **Bruk stemplingstider** bruker arbeidsperioden fra første
+innstempling til avsluttende utstempling. Plasseringsstemplinger verken deler
+perioden, øker timetallet eller utløser sen-ankomst-varsel. Manglende
+utstempling må fortsatt avklares før stemplingstid brukes til lønn. Vanlige
+ut-/innstemplinger for avbrudd beholdes som egne perioder. Lønn endres bare
+etter leders begrunnede valg og etter eksisterende regler for trekk innenfor
+planlagt vakt. Historiske plasseringsstemplinger beholdes også om funksjonen
+slås av. Ansatte kan som før besøke steder i andre avdelinger; stemplingene
+lagres i den ansattes egen avdeling.
+
+PC og PC-nett har samme oppsett og logg. Mobilnett og Android bruker samme
+API og oppsett. Leder kan etterregistrere besøk med manuell innstempling og
+valgt plassering inne i en eksisterende arbeidsperiode.
+
+English: Managers enable **Extended time clock** in Settings after enabling
+the time clock. Employees clock in again at each work location and clock out
+once, at any valid location, at the end of the workday. Intermediate location
+check-ins remain in the location log and never restart the paid session or
+trigger late-arrival alerts. Existing payroll approval rules still apply.
+Disabling the feature retains historic visits and does not change their hours.
