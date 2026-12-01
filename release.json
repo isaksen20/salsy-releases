@@ -37,11 +37,11 @@
       "platform": "debian-13-amd64"
     },
     "android": {
-      "version": "1.0.7",
-      "file": "salsy-android-1.0.7.apk",
+      "version": "1.0.8",
+      "file": "salsy-android-1.0.8.apk",
       "size": 35973741,
-      "sha256": "2359d6e0d938e29d9394f1607d1bc60a53b56189f411e242090adc46e6ccca9b",
-      "url": "https://github.com/isaksen20/salsy-releases/releases/download/v1.1.19/salsy-android-1.0.7.apk",
+      "sha256": "137552390cb950124a8dea5f5d2912e3a02a11fdf417455456f5431604b1f507",
+      "url": "https://github.com/isaksen20/salsy-releases/releases/download/v1.1.19/salsy-android-1.0.8.apk",
       "signer_sha256": "d88dfb630483f9eec6bbcea42baa9aff535f630bc26a77a652f67c6e62d0b22f",
       "platform": "android-24+-arm64-x86_64"
     },
@@ -85,8 +85,8 @@
   },
   "documentation": {
     "file": "Salsy-bruksanvisning.pdf",
-    "size": 774067,
-    "sha256": "6e94d14f72b187e350542a8ca80aabb63e54b9e1a0ac345386f0e56e6671b13a",
+    "size": 774088,
+    "sha256": "59e75b877c2b37a16a9fb8b4b2b39b9866aeb7f6bbc215abb281b91593d30b39",
     "url": "https://github.com/isaksen20/salsy-releases/releases/download/v1.1.19/Salsy-bruksanvisning.pdf"
   },
   "supplementary": {
@@ -296,8 +296,8 @@
     },
     "release_notes": {
       "file": "RELEASE_1.1.19.md",
-      "size": 1512,
-      "sha256": "cda55a099742c6c3820a78d01eb5af47f249a65f9e67c1a87c305e7599efe1a2",
+      "size": 1856,
+      "sha256": "e526ad7b68d35d8c777b2d34eca5d9a510a637070f8cf986ceb43bf95768a251",
       "url": "https://github.com/isaksen20/salsy-releases/releases/download/v1.1.19/RELEASE_1.1.19.md"
     }
   }

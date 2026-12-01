@@ -1,5 +1,15 @@
 # Salsy 1.1.19 – ryddigere mobilkalender
 
+## Android 1.0.8 – ikonretting 01.12.2026
+
+Pilen på «Oppdater kalender» følger nå sirkelbuen riktig, i både lys og mørk
+modus. Dette er en Android-oppdatering; server/PC er fortsatt 1.1.19.
+
+English: Android 1.0.8 fixes the calendar refresh arrowhead in light and dark
+mode. Server/desktop remain at 1.1.19.
+
+## Opprinnelig utgivelse
+
 - Kalenderen i Android og mobilnett viser bare stemplingsknappene, uten
   overskrift, instruksjoner eller ekstra ramme. Veiledning og valg for
   utvidet stempling finnes fortsatt i Innstillinger og bruksanvisningen.
