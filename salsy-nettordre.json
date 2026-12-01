@@ -1,0 +1,23 @@
+{
+  "order_number": "NETT-2026-0001",
+  "customer": {
+    "name": "Eksempelkunde",
+    "email": "kunde@example.no",
+    "phone": "+4799999999"
+  },
+  "payment_method": "vipps",
+  "payment_status": "paid",
+  "payment_reference": "nettbutikkens-vipps-referanse",
+  "fulfillment": "pickup",
+  "currency": "NOK",
+  "total_paid": "250.00",
+  "lines": [
+    {
+      "product_number": 1001,
+      "quantity": "2",
+      "unit_price_including_vat": "125.00",
+      "vat_rate": "25"
+    }
+  ],
+  "note": "Hentes i butikk"
+}
