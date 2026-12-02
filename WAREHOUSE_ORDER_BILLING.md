@@ -1,6 +1,6 @@
 # Lager: eget bruk, direktekunder og ordrefakturering
 
-Salsy server og PC 1.1.22, Warehouse Android 0.11.12. Funksjonene bruker samme
+Salsy server og PC 1.1.23, Warehouse Android 0.11.13. Funksjonene bruker samme
 server-API i PC, PC-nett, lager-nett og Warehouse Android. 
 ## Uttak til bedriftens eget bruk
 
@@ -97,3 +97,46 @@ The store reports the payment; Salsy does not independently verify Vipps.
 Unknown transmission outcomes require a manager's documented resolution before
 retrying. SMTP acceptance is not proof of final delivery. OAuth mail login and
 external invoicing API submission are not included.
+
+## Ordre i retur (1.1.23 / Warehouse 0.11.13)
+
+Åpne en ferdigpakket eller levert ordre og velg **Retur av ordre**. Direkteordre
+finnes under **Tidligere direkteordrer**. Dette er tilgjengelig i PC, PC-nett,
+lager-nett og Warehouse Android. Velg varelinjer, antall og returhylle; bruk
+**Velg alle gjenværende** for helretur. Oppgi årsak og kryss av for **Jeg bekrefter
+at returvarene er lagt tilbake på valgt hylle**. Først når **Registrer retur**
+lykkes, økes beholdningen på disse hyllene. Uten bekreftelse registreres ingenting.
+Også varer som er deaktivert for salg, kan returneres til en aktiv hylle.
+
+Delreturer bevarer gjenstående antall. Salsy sperrer for å returnere mer enn det
+som er pakket/solgt, og beskytter mot dobbel registrering ved gjentatt innsending.
+Returloggen beholder ordre, dato, bruker, varer, antall, hyller, årsak og beløp
+inkludert MVA. Ordre merkes **Delvis returnert** eller **Returnert**. Opprinnelige
+varelinjer og sendte e-postgrunnlag beholdes som historikk. Upakkede nettordre
+avbrytes med den eksisterende **Avbryt nettordre**-funksjonen.
+
+Retur er ikke en tilbakebetaling. Ufakturerte mengder reduseres med returantallet.
+Allerede utstedte fakturaer endres ikke: kreditnota og eventuell tilbakebetaling
+må behandles separat. Ved delretur av en allerede fakturert ordre kan dagens
+fulle kreditnota brukes sammen med en ny faktura for det kunden beholder;
+kontroller også øvrige linjer på fakturaen. Nettordre med Vipps må refunderes
+hos betalings-/nettbutikkleverandøren. Eksterne fakturagrunnlag må korrigeres i
+den eksterne tjenesten. Det sendes ikke automatisk en reture-post.
+
+Leder med lager- eller fakturatilgang kan bekrefte økonomisk oppfølging med en
+referanse til kreditnota/tilbakebetaling eller en begrunnelse for at betaling
+ikke var nødvendig. Dette er en dokumentert manuell bekreftelse, ikke en
+bankbekreftelse. Returbeløp følger utstedt faktura når den finnes, ellers lagret
+ordrepris. Eldre linjer uten prisgrunnlag bruker dagens pris som anslag og må
+kontrolleres før oppgjør. Originale fakturaer, lagerbevegelser og returhistorikk
+beholdes. Ingen penger flyttes automatisk.
+
+English: Open a completed order or direct-order history and choose **Order
+return**. Select quantities and destination shelves, enter a reason and explicitly
+confirm that the goods have physically been placed back on the shelf. Successful
+registration restores stock atomically, limits cumulative return quantities and
+keeps immutable return records. Unbilled invoice quantities are reduced; issued
+invoices and sent order emails remain unchanged. Credit notes, external service
+corrections and payment refunds are separate manual tasks. A manager records a
+follow-up reference; this does not verify a bank refund. No return email is sent
+automatically. Desktop, desktop web, warehouse web and Android share one API.
