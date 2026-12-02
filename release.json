@@ -46,11 +46,11 @@
       "platform": "android-24+-arm64-x86_64"
     },
     "warehouse_android": {
-      "version": "0.11.10",
-      "file": "salsy-warehouse-0.11.10.apk",
-      "size": 35353685,
-      "sha256": "42426785cb33d5804e7095c05bcb121d36e262ed9ec5669920579cc9738b6f3d",
-      "url": "https://github.com/isaksen20/salsy-releases/releases/download/v1.1.21/salsy-warehouse-0.11.10.apk",
+      "version": "0.11.11",
+      "file": "salsy-warehouse-0.11.11.apk",
+      "size": 35370069,
+      "sha256": "2478f013b91c374c84b9b91cc7fded0313c01c62cc5610c652e68a2bfd9c2249",
+      "url": "https://github.com/isaksen20/salsy-releases/releases/download/v1.1.21/salsy-warehouse-0.11.11.apk",
       "signer_sha256": "d88dfb630483f9eec6bbcea42baa9aff535f630bc26a77a652f67c6e62d0b22f",
       "platform": "android-24+-arm64-x86_64"
     },
@@ -317,6 +317,12 @@
       "size": 1888,
       "sha256": "e1b892efbf102b1fab05a283191c7f752077408f8ded77c3c5c4fe58d64c813b",
       "url": "https://github.com/isaksen20/salsy-releases/releases/download/v1.1.21/RELEASE_1.1.21.md"
+    },
+    "warehouse_android_release_notes": {
+      "file": "RELEASE_WAREHOUSE_0.11.11.md",
+      "size": 2229,
+      "sha256": "566ef87d9d3823882a5d0e886d226a10eb722369489ecbd58913ba641da51204",
+      "url": "https://github.com/isaksen20/salsy-releases/releases/download/v1.1.21/RELEASE_WAREHOUSE_0.11.11.md"
     }
   }
 }

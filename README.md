@@ -16,6 +16,12 @@ Kildekoden holdes privat; ingen åpen kildekodelisens gis. Se
 [distribusjonsinformasjon](NOTICE.md) og vilkår på
 [norsk](terms-nb.md) / [English](terms-en.md). Tredjepartslisenser følger pakkene.
 
+## Salsy Warehouse 0.11.11 (02.12.2026)
+
+**Tilkobling og appoppdatering:** Bytt tilkoblingsfil fra innlogging eller innstillinger. Reset rydder den gamle tilkoblingen og viser filvalg på nytt. Oppdateringssjekk, nedlastingsknapp og diskret oppdateringsikon fungerer også før innlogging. Server/PC er fortsatt 1.1.21. [Last ned APK](https://github.com/isaksen20/salsy-releases/releases/download/v1.1.21/salsy-warehouse-0.11.11.apk) · [Veiledning og tester](RELEASE_WAREHOUSE_0.11.11.md).
+
+**Connection and app updates:** Replace/reset the saved connection and access official update checks and downloads before login. A small header badge opens Settings when an update is available. Same APK signing certificate; no server update needed.
+
 ## Nytt i 1.1.21 / New in 1.1.21
 
 **Lager, arbeidsordre og nettbutikk:** Varer og mengder på arbeidsordre, «Må bestilles» ved manglende beholdning og varsler når varebehovet kommer på lager. «Eksporter API-oppsett (TXT)» gir en privat, ferdig utfylt tilkoblingsfil med en separat nøkkel og instruksjoner til Codex. Eget dokumentert lager-API med avdelingsbundne nøkler, disponibel lagerstatus og duplikatsikker innlesing av nettordre fra JSON-fil. Nettordre reserverer varer, pakkes i lagerflyten og bruker en ordrebundet kundekopi. Klikk og hent med Vipps-betaling rapportert av nettbutikken; nettbutikken må kontrollere betalingen selv. Hentebeskjeder åpnes som e-post-/SMS-utkast som sendes fra enheten. Server/PC 1.1.21, Android 1.0.9, Salsy Lager Android 0.11.10.
