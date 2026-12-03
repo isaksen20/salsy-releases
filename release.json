@@ -39,8 +39,8 @@
     "android": {
       "version": "1.0.11",
       "file": "salsy-android-1.0.11.apk",
-      "size": 35973741,
-      "sha256": "30bb5cac4223d6637c67d26621a6810f9436ca251d9ee4913b314f10d13e0b21",
+      "size": 35977837,
+      "sha256": "6afabd64942081255dcfc40b97648cbd4436fd505db28cb66077fa5ebc209960",
       "url": "https://github.com/isaksen20/salsy-releases/releases/download/v1.1.25/salsy-android-1.0.11.apk",
       "signer_sha256": "d88dfb630483f9eec6bbcea42baa9aff535f630bc26a77a652f67c6e62d0b22f",
       "platform": "android-24+-arm64-x86_64"
