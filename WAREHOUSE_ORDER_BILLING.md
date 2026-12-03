@@ -1,6 +1,6 @@
 # Lager: eget bruk, direktekunder og ordrefakturering
 
-Salsy server og PC 1.1.25, Warehouse Android 0.11.14, Salsy Android 1.0.11. Funksjonene bruker samme
+Salsy server og PC 1.1.26, Warehouse Android 1.0.0, Salsy Android 1.0.12. Funksjonene bruker samme
 server-API i PC, PC-nett, lager-nett og Warehouse Android. 
 ## Uttak til bedriftens eget bruk
 

@@ -1,14 +1,18 @@
 # Arbeidsordre – reservasjon, priser og fullføring
 
-Salsy server/PC 1.1.25 og Salsy Android 1.0.11 bruker samme arbeidsordre-API som
+Salsy server/PC 1.1.26 og Salsy Android 1.0.12 bruker samme arbeidsordre-API som
 PC-nett og mobilnett. Lager må aktiveres for materialer. Modulen Arbeidsordre
 aktiveres i Innstillinger; leder styrer påkrevde felt og tilleggsfelt.
 
 ## Varer og utførelsespris
 
 Legg til varer og antall i Ny/Rediger arbeidsordre. Manglende beholdning hindrer
-ikke opprettelse: **Må bestilles** vises. Sett **Pris for utførelse eks. MVA**
-og **MVA på utførelse (%)**; standard er 0 NOK og 25 %. Velg korrekt avgift.
+ikke opprettelse: **Må bestilles** vises. Sett **Pris for utførelse** og
+**MVA på utførelse (%)**; standard er 0 NOK og 25 %. Kryss av **Prisen for
+utførelse er inkl. MVA** for å oppgi et beløp inkludert MVA. Uten avkrysning
+er prisen eks. MVA, som tidligere. Serveren beregner avgiften og nettobeløpet;
+for eksempel gir 625 kroner inkl. 25 % MVA 500 kroner netto og 125 kroner MVA.
+Valget beholdes ved senere redigering. Velg korrekt avgift.
 Varene bruker salgspris eks. MVA og varens MVA-sats, aldri netto innkjøpskost.
 Varepris/sats lagres når varen legges til og beholdes ved senere mengdeendring.
 Åpne ordren for å se varepriser, reservasjon og samlet beløp eks./inkl. MVA.

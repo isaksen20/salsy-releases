@@ -1,6 +1,6 @@
 # Lagerverdi, nettopris og Excel-eksport
 
-Fra Salsy server/PC 1.1.24 og Warehouse 0.11.14.
+Oppdatert for Salsy server/PC 1.1.26 og Warehouse 1.0.0.
 
 ## Nettopris på varer
 
@@ -12,19 +12,17 @@ Leder med lager- eller fakturaadministrasjon kan sette prisgrunnlaget. Eldre
 klienter som utelater feltet ved redigering, sletter ikke lagret innkjøpspris.
 Vanlig lagertilgang gir ikke rett til å sette innkjøpspris ved vareopprettelse.
 
-## Total lagerverdi
+## Total lagerverdi i Beholdning
 
-Under **Lager → Beholdning** vises totalverdien over tabellen til høyre.
-Verdien beregnes på serveren som registrert antall på hver hylle multiplisert
-med dagens innkjøpspris eks. MVA. Hylleverdier avrundes til to desimaler og
-summeres. Også inaktive varer og historiske inaktive hyller med beholdning
-regnes med. Valgt avdeling avgrenser både oversikten og eksporten.
+Under **Lager → Beholdning** vises totalen over tabellen til høyre. Den er
+beregnet på serveren som antall på hver hylle × **Pris eks. MVA** (salgspris),
+avrundet til to desimaler per hylle og summert. Også registrert beholdning på
+inaktive varer og historiske inaktive hyller er med. Valgt avdeling avgrenser
+oversikten. Kolonnen med lagerverdi per rad og listen over manglende nettopriser
+er fjernet fra Beholdning. Manglende innkjøpspris påvirker ikke denne totalen.
 
-Varer med beholdning og manglende innkjøpspris vises som **Ikke verdsatt**.
-Da står det **Kjent lagerverdi eks. MVA (ufullstendig)** med antall varer som
-mangler nettopris. Salgspris brukes ikke som erstatning. Fyll inn manglende
-priser for å få fullstendig total. Dette er nåverdi basert på registrerte
-innkjøpspriser, ikke historisk FIFO/gjennomsnittskost eller automatisk ukurans.
+Nettoprisen beholdes på varen og brukes i varetellingseksporten. Dette er et
+annet prisgrunnlag enn totalen som vises i Beholdning.
 
 ## Eksporter lager til Excel
 
@@ -58,9 +56,9 @@ videresender også forespørselsnøkkelen fra appen til serveren.
 ## English
 
 Net purchase cost excluding VAT is separate from sales price and may be unknown
-(blank) or a known zero. Server-side valuation multiplies current cost by shelf
-quantities and sums rounded shelf values within the selected department.
-Unknown costs make the total incomplete; sales prices are never substituted.
+(blank) or a known zero. The stock screen total uses sales prices excluding VAT multiplied by shelf
+quantities. Per-row valuation and missing-purchase-cost banners are hidden.
+Counting workbooks retain purchase costs, with explicit unknown-cost warnings.
 Stock and stock-count XLSX downloads include totals and numeric fields. Counting
 sheets provide blank count inputs and difference/value formulas without updating
 stock automatically. Names are written as text; no macros or external links.
