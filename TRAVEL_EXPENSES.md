@@ -6,7 +6,7 @@ Server/PC/nettklient 0.85.3 og Salsy Android 0.33.2.
 
 1. Åpne **Reise og Utlegg** og velg **Last opp kvittering**. På mobilen kan du velge fil eller ta bilde. PNG, JPEG og PDF støttes. PNG/JPEG over 5 MiB tilpasses automatisk lokalt og lagres som JPEG på maksimalt 5 MiB. Originalfilen endres ikke. Bilder kan være inntil 50 MiB før tilpasning; ved konvertering støttes inntil 60 millioner bildepunkter. PDF-filer beholdes byte for byte og må fortsatt være maksimalt 5 MiB. Kontroller at tekst og beløp er leselige etter tilpasning.
 2. Oppgi dato, utgiftstype, hva kjøpet gjelder og beløpet på kvitteringen. For eksempel **Verktøy og rekvisita**, «Skruer fra Biltema», 149,90 kr. Angi om du har betalt selv og skal ha refusjon. Bedriftskort gir ingen refusjon til den ansatte.
-3. Ved annen valuta: legg inn dokumentert kurs til NOK og dokumentasjon av kortbelastning/kurs. Salsy henter ikke en tilfeldig valutakurs. For taxi registreres godkjenning eller begrunnelse.
+3. Ved annen valuta: legg inn dokumentert kurs til NOK og dokumentasjon av kortbelastning/kurs. Salsy henter ikke en tilfeldig valutakurs. Taxi krever ikke egen begrunnelse. Dato, beløp og vedlagt kvittering er tilstrekkelig for utleggsgrunnlaget. Beskrivelse er valgfri. Attestant og bekreftelse velges ved innsending som før.
 4. Kvitteringen lagres i **Mine kvitteringer**, også uten en reise eller et krav.
 5. Trykk **Utlegg**, fyll inn overskrift og formål, velg attestant og kvitteringene. Ingen reise, diett eller kjøring kreves for vanlige utlegg.
 6. Velg **Beregn og kontroller**, **Lagre utkast**, bekreft navn og grunnlag, og **Send til attestering**. Returnerte krav kan redigeres og sendes på nytt. Utkast og ventende krav kan trekkes. Kvitteringer i historikken beholdes.
