@@ -1,6 +1,6 @@
 # Lager: eget bruk, direktekunder og ordrefakturering
 
-Salsy server og PC 1.1.23, Warehouse Android 0.11.13. Funksjonene bruker samme
+Salsy server og PC 1.1.25, Warehouse Android 0.11.14, Salsy Android 1.0.11. Funksjonene bruker samme
 server-API i PC, PC-nett, lager-nett og Warehouse Android. 
 ## Uttak til bedriftens eget bruk
 
@@ -10,7 +10,7 @@ Lager-nett har også et valg i menyen. Beholdningen reduseres straks; lagerlogge
 beholder dato, tidspunkt, vare, hylle, antall, årsak og bruker. Dette er ikke et
 salg og oppretter ingen kunde, ordre eller faktura. Ingen regnskapspostering
 eller MVA-beregning foretas automatisk for eget bruk. Varer kan ikke tas fra
-beholdning som allerede trengs for reserverte nettordre.
+beholdning som allerede trengs for reserverte nettordre eller arbeidsordre.
 
 ## Direktekunde
 
@@ -140,3 +140,13 @@ invoices and sent order emails remain unchanged. Credit notes, external service
 corrections and payment refunds are separate manual tasks. A manager records a
 follow-up reference; this does not verify a bank refund. No return email is sent
 automatically. Desktop, desktop web, warehouse web and Android share one API.
+
+
+## Arbeidsordre fra 1.1.25
+
+Fullførte arbeidsordre bruker samme SMTP-oppsett og sikre sendekø når ekstern
+ordrefakturering er valgt eller fakturamodulen er deaktivert. Meldingen heter
+**Salsy arbeidsordre (nummer)** og har også utførelsespris, MVA, varepriser,
+ordredetaljer, egne felt og lageruttak. Fullføring krever komplett SMTP-oppsett
+og full lagerdekning. Se [Arbeidsordre](WORK_ORDERS.md) for reservasjoner,
+automatisk materialuttak og håndtering av sendefeil.
