@@ -4,7 +4,7 @@ Last ned fra [nyeste utgivelse](https://github.com/isaksen20/salsy-releases/rele
 [Bruksanvisning (PDF)](https://github.com/isaksen20/salsy-releases/releases/latest/download/Salsy-bruksanvisning.pdf) ·
 [Regnskapsfører – bruksanvisning (PDF)](https://github.com/isaksen20/salsy-releases/releases/latest/download/Salsy-regnskapsforer-bruksanvisning.pdf) ·
 [Lager-API (PDF)](https://github.com/isaksen20/salsy-releases/releases/latest/download/Salsy-lager-API.pdf) ·
-[Utgivelsesnotat 1.1.26](RELEASE_1.1.26.md) ·
+[Utgivelsesnotat 1.1.27](RELEASE_1.1.27.md) ·
 [Ressursstyring](RESOURCE_MANAGEMENT.md) · [Kompetanse](COMPETENCIES.md) ·
 [Reise og Utlegg](TRAVEL_EXPENSES.md) · [Kurs](COURSES.md) · [Regnskapsfører](ACCOUNTANT.md) ·
 [PowerOffice og lønnseksport](POWER_OFFICE_PAYROLL.md) · [Ferieoppgjør](VACATION_FINANCE.md) · [Personalverktøy](STAFF_TOOLS.md) · [Bruksstatistikk](USAGE_STATISTICS.md) ·
@@ -16,9 +16,15 @@ Kildekoden holdes privat; ingen åpen kildekodelisens gis. Se
 [distribusjonsinformasjon](NOTICE.md) og vilkår på
 [norsk](terms-nb.md) / [English](terms-en.md). Tredjepartslisenser følger pakkene.
 
-## Nytt i 1.1.26 / New in 1.1.26
+## Nytt i 1.1.27 / New in 1.1.27
 
-**Arbeidsordre og lager:** Utførelsespris kan oppgis inkl. MVA med et eget valg. Salsy beregner netto, MVA og total, og lagrer prisgrunnlaget ved fullføring. Beholdning viser total lagerverdi basert på salgspris eks. MVA; radkolonnen med lagerverdi og listen over manglende nettopriser er fjernet. Varetellingseksporten bruker fortsatt netto innkjøpspris. Server/PC 1.1.26, Salsy Android 1.0.12, Warehouse 1.0.0. [Arbeidsordre](WORK_ORDERS.md) · [Lager og varetelling](WAREHOUSE_VALUATION.md).
+**Ansattnummer, Minioppgaver og Warehouse på web:** Felles grunnnummer for automatisk nummerering, skrollbar liste over minioppgaver og lokal lesing av QR- og strekkoder i nettlesere uten innebygd strekkodeleser. Tilgangskontrollen for felles nummerinnstillinger er strammet inn.
+
+**Employee numbering, mini tasks and Warehouse web:** Configurable starting employee number, scrollable mini-task list and locally decoded QR codes and barcodes. Shared numbering settings require company-wide access when departments are enabled.
+
+## Fra 1.1.26 / Since 1.1.26
+
+**Arbeidsordre og lager:** Utførelsespris kan oppgis inkl. MVA med et eget valg. Salsy beregner netto, MVA og total, og lagrer prisgrunnlaget ved fullføring. Beholdning viser total lagerverdi basert på salgspris eks. MVA; radkolonnen med lagerverdi og listen over manglende nettopriser er fjernet. Varetellingseksporten bruker fortsatt netto innkjøpspris. Server/PC 1.1.27, Salsy Android 1.0.12, Warehouse 1.0.0. [Arbeidsordre](WORK_ORDERS.md) · [Lager og varetelling](WAREHOUSE_VALUATION.md).
 
 **Work orders and inventory:** Optional tax-inclusive execution pricing, exact server-side net/VAT totals and immutable completion snapshots. Stock-screen totals use sales prices excluding VAT; counting workbooks retain purchase costs. The per-row valuation column and missing-cost banner are removed from stock screens.
 
@@ -36,7 +42,7 @@ Kildekoden holdes privat; ingen åpen kildekodelisens gis. Se
 
 ## Fra 1.1.23 / Since 1.1.23
 
-**Ordre i retur:** Hel- og delretur fra ferdig ordre eller tidligere direkteordre. Velg antall og returhylle, skriv årsak og bekreft at varene er lagt tilbake på hyllen. Beholdningen oppdateres og returen loggføres. Ufakturert antall reduseres; kreditnota og tilbakebetaling følges opp separat. Server/PC 1.1.26, Warehouse 1.0.0. [Veiledning](WAREHOUSE_ORDER_BILLING.md).
+**Ordre i retur:** Hel- og delretur fra ferdig ordre eller tidligere direkteordre. Velg antall og returhylle, skriv årsak og bekreft at varene er lagt tilbake på hyllen. Beholdningen oppdateres og returen loggføres. Ufakturert antall reduseres; kreditnota og tilbakebetaling følges opp separat. Server/PC 1.1.27, Warehouse 1.0.0. [Veiledning](WAREHOUSE_ORDER_BILLING.md).
 
 **Order returns:** Confirmed shelf restocking, full and partial returns, duplicate protection and an audit trail across desktop, web and Warehouse Android. Unbilled quantities are reduced. Issued invoices, external corrections and payment refunds require separate follow-up; no automatic money transfer.
 
@@ -52,13 +58,13 @@ Bytt tilkoblingsfil fra innlogging eller innstillinger. Reset rydder den gamle t
 
 ## Fra 1.1.21 / Since 1.1.21
 
-**Lager, arbeidsordre og nettbutikk:** Varer og mengder på arbeidsordre, «Må bestilles» ved manglende beholdning og varsler når varebehovet kommer på lager. «Eksporter API-oppsett (TXT)» gir en privat, ferdig utfylt tilkoblingsfil med en separat nøkkel og instruksjoner til Codex. Eget dokumentert lager-API med avdelingsbundne nøkler, disponibel lagerstatus og duplikatsikker innlesing av nettordre fra JSON-fil. Nettordre reserverer varer, pakkes i lagerflyten og bruker en ordrebundet kundekopi. Klikk og hent med Vipps-betaling rapportert av nettbutikken; nettbutikken må kontrollere betalingen selv. Hentebeskjeder åpnes som e-post-/SMS-utkast som sendes fra enheten. Server/PC 1.1.26, Android 1.0.12, Salsy Lager Android 1.0.0.
+**Lager, arbeidsordre og nettbutikk:** Varer og mengder på arbeidsordre, «Må bestilles» ved manglende beholdning og varsler når varebehovet kommer på lager. «Eksporter API-oppsett (TXT)» gir en privat, ferdig utfylt tilkoblingsfil med en separat nøkkel og instruksjoner til Codex. Eget dokumentert lager-API med avdelingsbundne nøkler, disponibel lagerstatus og duplikatsikker innlesing av nettordre fra JSON-fil. Nettordre reserverer varer, pakkes i lagerflyten og bruker en ordrebundet kundekopi. Klikk og hent med Vipps-betaling rapportert av nettbutikken; nettbutikken må kontrollere betalingen selv. Hentebeskjeder åpnes som e-post-/SMS-utkast som sendes fra enheten. Server/PC 1.1.27, Android 1.0.12, Salsy Lager Android 1.0.0.
 
 **Inventory, work orders and webshop:** Product requirements, missing-stock labels and arrival notifications. A documented inventory API provides department-bound credentials, available quantities and idempotent JSON order import. Pickup orders reserve stock, reuse warehouse packing and keep order-only customer details. Vipps verification stays with the webshop; pickup notifications open email/SMS drafts for the operator to send. [API guide (PDF)](https://github.com/isaksen20/salsy-releases/releases/latest/download/Salsy-lager-API.pdf) · [JSON example](salsy-nettordre.json).
 
 ## Avtalearbeid fra 1.1.20 / Agreements from 1.1.20
 
-**Avtaler og brukeropprettelse:** Egne avtalemaler med tekstbokser og utfyllingsfelt, tydelig bekreftelse ved sending til signering, valgfrie felter og PDF med bedriftslogo og elektroniske signeringsbekreftelser. Valgfritt automatisk ansattnummer/lønnsnummer og brukernavn. «Send e-post» åpner et velkomstutkast i e-postprogrammet med midlertidige innloggingsdata. Server/PC 1.1.26; Android 1.0.12 bruker den eksisterende signeringsflyten.
+**Avtaler og brukeropprettelse:** Egne avtalemaler med tekstbokser og utfyllingsfelt, tydelig bekreftelse ved sending til signering, valgfrie felter og PDF med bedriftslogo og elektroniske signeringsbekreftelser. Valgfritt automatisk ansattnummer/lønnsnummer og brukernavn. «Send e-post» åpner et velkomstutkast i e-postprogrammet med midlertidige innloggingsdata. Server/PC 1.1.27; Android 1.0.12 bruker den eksisterende signeringsflyten.
 
 **Agreements and account creation:** Custom templates, optional inputs, explicit signing-delivery receipts, and branded PDFs with authenticated signature blocks. Optional employee-number and username generation. An explicit email action opens a temporary-credentials welcome draft in the configured email application. Desktop and web share the server rules. Existing Android signature access is retained.
 
@@ -66,13 +72,13 @@ Bytt tilkoblingsfil fra innlogging eller innstillinger. Reset rydder den gamle t
 
 **Android 1.0.8 (01.12.2026):** Rettet pilspissen på kalenderens oppdateringsikon i lys og mørk modus. / Fixed the calendar refresh arrowhead in light and dark mode. Server/PC remains at 1.1.19.
 
-**Kompakt mobilkalender:** Stempling viser bare knappene på Android og mobilnett. Kalenderoppdatering ligger som en liten ikonknapp ved logoen. Android viser et diskret blått/turkist nedlastingsikon øverst til høyre når en ny offisiell appversjon finnes; trykk for å åpne Innstillinger og laste ned. Ikonene holder seg på én linje på smale skjermer. Server/PC 1.1.26, Salsy Android 1.0.12.
+**Kompakt mobilkalender:** Stempling viser bare knappene på Android og mobilnett. Kalenderoppdatering ligger som en liten ikonknapp ved logoen. Android viser et diskret blått/turkist nedlastingsikon øverst til høyre når en ny offisiell appversjon finnes; trykk for å åpne Innstillinger og laste ned. Ikonene holder seg på én linje på smale skjermer. Server/PC 1.1.27, Salsy Android 1.0.12.
 
 **Compact mobile calendar:** Clock buttons use less space, and calendar refresh moves to the header. Android shows a small Salsy-coloured download icon only when an official app update is available. Tapping it opens Settings. No extra header row is added.
 
 ## Fra 1.1.18 / Since 1.1.18
 
-**Utvidet stempling:** Leder kan aktivere funksjonen under Innstillinger → Stemplingssystem når stempling er aktivert. Ansatte stempler inn på nytt ved bytte av arbeidssted og stempler ut én gang ved arbeidsdagens slutt. Mellomregistreringene logges med sted og tidspunkt; kalender, vaktbok og «Bruk stemplingstider» beholder første inn- og avsluttende utstempling som arbeidsperiode. Funksjonen er av som standard. Oppdater server/PC til 1.1.26 og Salsy Android til 1.0.12. Se [stemplingsveiledningen](STAFF_TOOLS.md).
+**Utvidet stempling:** Leder kan aktivere funksjonen under Innstillinger → Stemplingssystem når stempling er aktivert. Ansatte stempler inn på nytt ved bytte av arbeidssted og stempler ut én gang ved arbeidsdagens slutt. Mellomregistreringene logges med sted og tidspunkt; kalender, vaktbok og «Bruk stemplingstider» beholder første inn- og avsluttende utstempling som arbeidsperiode. Funksjonen er av som standard. Oppdater server/PC til 1.1.27 og Salsy Android til 1.0.12. Se [stemplingsveiledningen](STAFF_TOOLS.md).
 
 **Extended time clock:** Optional location check-ins record where an employee works without restarting the working session. One final checkout closes it. Desktop, desktop web, mobile web and Android use the same API and payroll rules. Restart the server and reload web clients after updating.
 
@@ -90,21 +96,21 @@ Bytt tilkoblingsfil fra innlogging eller innstillinger. Reset rydder den gamle t
 
 ## Fra 1.1.15 / Since 1.1.15
 
-**Stemplingsetikett:** Nytt PDF-format på 4 × 6 tommer ved siden av dagens A4. Stor QR-kode, «Salsy stempling» og plasseringens navn i fet svart skrift. Tilgjengelig i PC, PC-nett og Android; samme kode brukes som før. Nye koder har Salsy-klokken i midten i rent svart/hvitt. Eksisterende koder beholder sitt opprinnelige utseende. Skriv ut i faktisk størrelse / 100 %. En feil ved NFC-skanning i nettklientene er også rettet. Server/PC 1.1.26; Android 1.0.12.
+**Stemplingsetikett:** Nytt PDF-format på 4 × 6 tommer ved siden av dagens A4. Stor QR-kode, «Salsy stempling» og plasseringens navn i fet svart skrift. Tilgjengelig i PC, PC-nett og Android; samme kode brukes som før. Nye koder har Salsy-klokken i midten i rent svart/hvitt. Eksisterende koder beholder sitt opprinnelige utseende. Skriv ut i faktisk størrelse / 100 %. En feil ved NFC-skanning i nettklientene er også rettet. Server/PC 1.1.27; Android 1.0.12.
 
 **Clock location labels:** additional portrait 4 × 6 inch PDF with a large vector QR, “Salsy stempling” and the location name in bold black text. Available in desktop, desktop web and Android, using the existing location credential. New credentials include a monochrome Salsy clock icon; existing codes keep their original artwork. Print at actual size / 100%. Also fixes an NFC scanning error in the web clients.
 
 ## Fra 1.1.14 / Since 1.1.14
 
-**Overtid og lønnsartnummer:** Innstillinger har et samlet oppsett for overtidsgrenser og satser, med valgfrie 50/100 % og tidsrom, ukedager og helligdager for høy sats. Standard er lovens 40 % og normalt 9/40 timer; valgt tariff beholdes. PDF viser tallkode sammen med tekstkoden; CSV og vanlig Excel får en egen kolonne. Uten eget register brukes dokumenterte PowerOffice-standarder 100 Fastlønn og 120 Timelønn. Egne koblinger har forrang. Server/PC 1.1.26; Android 1.0.12.
+**Overtid og lønnsartnummer:** Innstillinger har et samlet oppsett for overtidsgrenser og satser, med valgfrie 50/100 % og tidsrom, ukedager og helligdager for høy sats. Standard er lovens 40 % og normalt 9/40 timer; valgt tariff beholdes. PDF viser tallkode sammen med tekstkoden; CSV og vanlig Excel får en egen kolonne. Uten eget register brukes dokumenterte PowerOffice-standarder 100 Fastlønn og 120 Timelønn. Egne koblinger har forrang. Server/PC 1.1.27; Android 1.0.12.
 
 **Overtime and numeric pay item codes:** company overtime thresholds and rates can be configured in Settings, including 50/100% and periods for the higher rate. Statutory defaults remain 40% and normally 9/40 hours, with collective agreements retained. PDF exports show numeric and text codes together; CSV and regular Excel include a separate numeric-code column. Documented PowerOffice defaults are used for fixed salary (100) and hourly pay (120) when no custom register exists. Company mappings take precedence.
 
 ## Fra 1.1.13 / Since 1.1.13
 
-**Bankdager og lønnsgrunnlag:** utbetalingsdato flyttes til siste bankdag før helg, norsk helligdag eller julaften. Skjæringsdatoen flyttes tilsvarende og videre til siste virkedag ved behov. Opptjeningsperiodene følger hverandre uten hull; tidligere utstedte lønnsslipper beholder sine lagrede perioder. Faktisk utbetalingsdato vises i PC/nett, på mobil og i Android. PDF viser **TOTALT FØR SKATT** med fet skrift øverst på hver ansatts side, også fortsettelsessider; refusjoner vises separat. Server/PC 1.1.26; Android 1.0.12.
+**Bankdager og lønnsgrunnlag:** utbetalingsdato flyttes til siste bankdag før helg, norsk helligdag eller julaften. Skjæringsdatoen flyttes tilsvarende og videre til siste virkedag ved behov. Opptjeningsperiodene følger hverandre uten hull; tidligere utstedte lønnsslipper beholder sine lagrede perioder. Faktisk utbetalingsdato vises i PC/nett, på mobil og i Android. PDF viser **TOTALT FØR SKATT** med fet skrift øverst på hver ansatts side, også fortsettelsessider; refusjoner vises separat. Server/PC 1.1.27; Android 1.0.12.
 
-**Banking dates and payroll PDFs:** paydays move to the preceding Norwegian banking day, with a matching cut-off adjustment and contiguous earning windows. Issued payslips retain their frozen periods. Actual payment dates appear across desktop, web and Android. Each employee's PDF page, including continuation pages, shows a bold **TOTAL BEFORE TAX**; reimbursements are separate. Server/PC 1.1.26; Android 1.0.12.
+**Banking dates and payroll PDFs:** paydays move to the preceding Norwegian banking day, with a matching cut-off adjustment and contiguous earning windows. Issued payslips retain their frozen periods. Actual payment dates appear across desktop, web and Android. Each employee's PDF page, including continuation pages, shows a bold **TOTAL BEFORE TAX**; reimbursements are separate. Server/PC 1.1.27; Android 1.0.12.
 
 ## Fra 1.1.12 / Since 1.1.12
 
@@ -172,7 +178,7 @@ Optional equipment inspections include editable checklists, automatic five-digit
 
 ## Fra 1.0.1 / Since 1.0.1
 
-HMS har kompakte faneknapper som på Ansettelse-siden. Aktiv fane er markert. PC-nett viser flere korte rader ved behov, mens mobilnett og Android lar fanerekken rulles sideveis. Dette retter den store loddrette menyen som tok opp skjermen. Oppdater server og PC til **1.1.26**, og Salsy Android til **1.0.12**. Start serveren på nytt og last nettklientene på nytt. Ingen ny Caddyfile kreves.
+HMS har kompakte faneknapper som på Ansettelse-siden. Aktiv fane er markert. PC-nett viser flere korte rader ved behov, mens mobilnett og Android lar fanerekken rulles sideveis. Dette retter den store loddrette menyen som tok opp skjermen. Oppdater server og PC til **1.1.27**, og Salsy Android til **1.0.12**. Start serveren på nytt og last nettklientene på nytt. Ingen ny Caddyfile kreves.
 
 HMS now uses compact tabs with a visible selected state across desktop, web and Android. Mobile tabs scroll horizontally.
 
@@ -184,7 +190,7 @@ Utgaven inkluderer også arbeidsavtaler og taushetserklæringer med elektronisk 
 
 The complete health and safety workspace includes risk assessments, job safety analyses, inspections, controlled documents, action plans, annual schedules, qualifications, confidential surveys and a separate identified confidential reporting channel. Ordinary administrators do not automatically see confidential cases. See the Norwegian guides before company activation. This is not an independent safety certification or automatic legal compliance approval.
 
-Oppdater server og PC til **1.1.26**, start serveren på nytt, oppdater Android og last nettklientene på nytt. [Utgivelsesnotat](RELEASE_1.1.26.md). ARM64 har samme serverfunksjoner. Fysisk telefon, Raspberry Pi og faktisk systemd-oppstart er ikke testet i denne runden; automatiske tester bruker syntetiske data. Privat serveradministrasjon beholdes lokalt.
+Oppdater server og PC til **1.1.27**, start serveren på nytt, oppdater Android og last nettklientene på nytt. [Utgivelsesnotat](RELEASE_1.1.27.md). ARM64 har samme serverfunksjoner. Fysisk telefon, Raspberry Pi og faktisk systemd-oppstart er ikke testet i denne runden; automatiske tester bruker syntetiske data. Privat serveradministrasjon beholdes lokalt.
 
 ## Fra 0.97.3 / Since 0.97.3
 
@@ -208,8 +214,8 @@ Fra 0.97.3 følger også forbedringene som først ble laget lokalt etter 0.97.0:
 - Utvidet deling av ordinære ansattilganger for Administrator/leder og IT med brukeradministrasjon. Regnskapsførertilgangene forblir avgrenset til regnskapsførerrollen.
 - **Stoffkartotek** med import/eksport i **.sdb**, original PDF og faremerking/tiltak/verneutstyr. Import krever gjennomgang, hopper over identiske duplikater og overskriver ikke eksisterende produkter. Avdelingsgrenser håndheves. **48 produktikoner**.
 
-Oppdater server og PC til **1.1.26**, start serveren på nytt og last nettklientene
-på nytt. [Utgivelsesnotat / release notes](RELEASE_1.1.26.md).
+Oppdater server og PC til **1.1.27**, start serveren på nytt og last nettklientene
+på nytt. [Utgivelsesnotat / release notes](RELEASE_1.1.27.md).
 
 Automatic passkey prompts are available on remembered devices across mobile,
 desktop/accountant and Warehouse web. Native Android biometrics start at login
@@ -452,9 +458,9 @@ Les [testveiledningen](SALSY_KASSE.md).
 
 | Program | Versjon | Plattform |
 | --- | --- | --- |
-| Salsy Server | 1.1.26 | Debian 13 amd64 |
-| Salsy Server ARM64 | 1.1.26 | Debian 13 arm64 / 64-bits Raspberry Pi OS (trixie) |
-| Salsy PC-klient | 1.1.26 | Debian 13 amd64 |
+| Salsy Server | 1.1.27 | Debian 13 amd64 |
+| Salsy Server ARM64 | 1.1.27 | Debian 13 arm64 / 64-bits Raspberry Pi OS (trixie) |
+| Salsy PC-klient | 1.1.27 | Debian 13 amd64 |
 | Salsy PRP, frittstående | 0.2.28 | Debian 13 amd64 |
 | Salsy Android | 1.0.12 | Android 7+, arm64 eller x86_64 |
 | Salsy Warehouse Android | 1.0.0 | Android 7+, arm64 eller x86_64 |
