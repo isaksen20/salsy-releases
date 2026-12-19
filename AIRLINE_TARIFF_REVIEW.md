@@ -95,6 +95,16 @@ Fast månedslønn og allerede betalt fravær får ikke et slikt dobbelt tillegg.
 Dette er forskjellig fra ekstraordinær tilkalling og dens egen garanti.
 Samordning med alle andre tariffbestemte tillegg er fortsatt ikke fullstendig.
 
+Under **Innstillinger → Minste oppmøtetid** kan leder, administrator og
+IT-ansvarlig angi et minimum i hele minutter for valgt avdeling. Andre
+brukerkontoer kan få tilgang via **Administrere minste oppmøtetid**.
+Oppgi 0 for å slå av avdelingsregelen. Med avkrysset **Tilbakevirkende kraft**
+brukes den nye avdelingsregelen også når tidligere oppmøter beregnes på nytt.
+Ellers gjelder endringen fra og med lagringsdagen og eldre oppmøter beholder
+tidligere regler. Et sammenhengende oppmøte bruker regelen for startdagen.
+Salsy bruker det høyeste minimumet dersom både avdelingsregelen og
+tariffregelen gjelder. Tidligere utbetalt lønn etterbetales ikke automatisk.
+
 ## Luftfartsoverenskomsten med HK
 
 [Grunntekst 2024–2026](https://hk.no/shared-files/3350/?Luftfartsoverenskomsten+HK-NHO+Luftfart+2024-2026+web.pdf=)
